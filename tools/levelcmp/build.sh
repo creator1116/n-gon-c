@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /home/claude/n-gon-c && cc -std=c99 -O2 -w -DNGON_CMP -Wl,--wrap=math_random -o /tmp/cmp/ngon_cmp src/jsmath.c src/storage.c src/zenith.c src/matter.c src/engine.c src/physics.c src/player.c src/level.c src/simulation.c src/bullet.c src/tech.c src/mob.c src/spawn.c src/powerup.c src/lore.c src/canvas.c src/ui_logic.c src/sight.c src/sound.c src/image.c src/images_gen.c src/index.c src/jssort.c src/tech_kw_gen.c src/headless_test.c /tmp/cmp/wrap/wrap.c -lm

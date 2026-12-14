@@ -1,0 +1,53 @@
+# n-gon C port: Nintendo 3DS build (turn 387). Needs devkitPro with the 3DS packages (devkitARM, libctru, citro2d,
+# citro3d, 3dstools). From the devkitPro MSYS2 shell (Windows) or a shell with $DEVKITARM set:
+#     make -f Makefile.3ds            ->  n-gon.3dsx  (copy to sdmc:/3ds/n-gon/ and start it from the Homebrew Launcher)
+#     make -f Makefile.3ds clean
+# Adapted from devkitPro's 3ds-examples template (graphics/gpu/2d_shapes), with no graphics, data, romfs or shaders.
+.SUFFIXES:
+ifeq ($(strip $(DEVKITARM)),)
+$(error "Please set DEVKITARM in your environment. export DEVKITARM=<path to>devkitARM")
+endif
+TOPDIR ?= $(CURDIR)
+include $(DEVKITARM)/3ds_rules
+
+TARGET      := n-gon
+BUILD       := build3ds
+SOURCES     := src
+APP_TITLE   := n-gon
+APP_DESCRIPTION := n-gon, ported to C
+APP_AUTHOR  := landgreen (game); C port
+
+ARCH     := -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft
+CFLAGS   := -g -Wall -O2 -mword-relocations -ffunction-sections -std=gnu99 $(ARCH)
+CFLAGS   += $(INCLUDE) -D__3DS__
+ASFLAGS  := -g $(ARCH)
+LDFLAGS   = -specs=3dsx.specs -g $(ARCH) -Wl,-Map,$(notdir $*.map)
+LIBS     := -lcitro2d -lcitro3d -lctru -lm
+LIBDIRS  := $(CTRULIB)
+
+ifneq ($(BUILD),$(notdir $(CURDIR)))
+export OUTPUT  := $(CURDIR)/$(TARGET)
+export TOPDIR  := $(CURDIR)
+export VPATH   := $(foreach dir,$(SOURCES),$(CURDIR)/$(dir))
+export DEPSDIR := $(CURDIR)/$(BUILD)
+# the game (the same files as the PC build's CORE), the shared renderer, the 3DS backend; not render_sdl.c or the tests
+CFILES := jsmath.c storage.c zenith.c matter.c engine.c physics.c player.c level.c simulation.c bullet.c tech.c mob.c spawn.c \
+          powerup.c lore.c canvas.c ui_logic.c sight.c sound.c image.c images_gen.c render_common.c render_3ds.c platform_3ds.c main.c
+export LD := $(CC)
+export OFILES := $(CFILES:.c=.o)
+export INCLUDE := $(foreach dir,$(LIBDIRS),-I$(dir)/include) -I$(CURDIR)/$(BUILD) -I$(CURDIR)/src
+export LIBPATHS := $(foreach dir,$(LIBDIRS),-L$(dir)/lib)
+export _3DSXDEPS := $(OUTPUT).smdh
+export _3DSXFLAGS += --smdh=$(CURDIR)/$(TARGET).smdh
+.PHONY: all clean
+all:
+	@mkdir -p $(BUILD)
+	@$(MAKE) --no-print-directory -C $(BUILD) -f $(CURDIR)/Makefile.3ds
+clean:
+	@echo clean ...
+	@rm -fr $(BUILD) $(TARGET).3dsx $(OUTPUT).smdh $(TARGET).elf
+else
+$(OUTPUT).3dsx : $(OUTPUT).elf $(_3DSXDEPS)
+$(OUTPUT).elf  : $(OFILES)
+-include $(DEPSDIR)/*.d
+endif

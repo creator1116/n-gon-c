@@ -1,0 +1,3552 @@
+[
+ {
+  "unit": "trainBoss2",
+  "boss": true,
+  "js_lines": 254,
+  "c_functions": [
+   "trainBoss2_onDamage",
+   "trainBoss2_laser",
+   "trainBoss2_do",
+   "spawn_trainBoss2",
+   "trainBoss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.015,
+   40.0,
+   75.0,
+   80.0,
+   116.67,
+   124.5,
+   266.67,
+   313.25,
+   350.0,
+   500.0,
+   562.25,
+   650.0,
+   675.0,
+   751.0,
+   775.0,
+   850.0,
+   925.0,
+   1000.0,
+   1025.0,
+   1083.33,
+   1141.67,
+   1200.0,
+   1250.0,
+   1412.5,
+   1440.0,
+   1453.4,
+   1625.0,
+   1750.0,
+   1880.0,
+   1906.8,
+   2000.0,
+   2250.0,
+   2320.0,
+   2360.2,
+   2500.0,
+   2750.0,
+   2760.0,
+   2813.6,
+   3000.0,
+   3200.0,
+   3267.0,
+   3500.0,
+   3501.0,
+   3502.0,
+   3503.0,
+   4000.0,
+   4500.0,
+   5000.0,
+   5500.0,
+   6000.0,
+   6450.0,
+   6500.0,
+   6900.0,
+   7000.0,
+   7350.0,
+   7500.0,
+   7800.0,
+   7950.0,
+   8000.0,
+   8100.0,
+   8500.0,
+   8557.0,
+   9000.0,
+   9014.0,
+   9471.0,
+   9500.0,
+   9928.0,
+   10000.0,
+   10333.67,
+   10500.0,
+   10739.33,
+   11000.0,
+   11145.0,
+   11440.0,
+   11638.0,
+   11880.0,
+   12131.0,
+   12320.0,
+   12487.33,
+   12760.0,
+   12843.67,
+   13200.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 82,
+  "not_ported": false
+ },
+ {
+  "unit": "trainBoss",
+  "boss": true,
+  "js_lines": 197,
+  "c_functions": [
+   "trainBoss_onDamage",
+   "trainBoss_onDeath",
+   "trainBoss_do",
+   "spawn_trainBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   75.0,
+   116.67,
+   124.5,
+   266.67,
+   313.25,
+   350.0,
+   500.0,
+   562.25,
+   650.0,
+   675.0,
+   751.0,
+   775.0,
+   850.0,
+   925.0,
+   1000.0,
+   1025.0,
+   1083.33,
+   1141.67,
+   1200.0,
+   1250.0,
+   1412.5,
+   1440.0,
+   1453.4,
+   1500.0,
+   1625.0,
+   1750.0,
+   1880.0,
+   1906.8,
+   2000.0,
+   2250.0,
+   2320.0,
+   2360.2,
+   2500.0,
+   2750.0,
+   2760.0,
+   2813.6,
+   3000.0,
+   3200.0,
+   3267.0,
+   3500.0,
+   3501.0,
+   3502.0,
+   3503.0,
+   4000.0,
+   4500.0,
+   5000.0,
+   5500.0,
+   6000.0,
+   6450.0,
+   6500.0,
+   6900.0,
+   7000.0,
+   7350.0,
+   7500.0,
+   7800.0,
+   7950.0,
+   8000.0,
+   8100.0,
+   8500.0,
+   8557.0,
+   9000.0,
+   9014.0,
+   9471.0,
+   9500.0,
+   9928.0,
+   10000.0,
+   10333.67,
+   10500.0,
+   10739.33,
+   11000.0,
+   11145.0,
+   11440.0,
+   11638.0,
+   11880.0,
+   12131.0,
+   12320.0,
+   12487.33,
+   12760.0,
+   12843.67,
+   13200.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 81,
+  "not_ported": false
+ },
+ {
+  "unit": "finalBoss",
+  "boss": true,
+  "js_lines": 817,
+  "c_functions": [
+   "finalBoss_onDamage",
+   "finalBoss_invulnerable",
+   "finalBoss_sierpinski",
+   "finalBoss_healthBarFinal",
+   "finalBoss_do",
+   "finalBoss_onDeath",
+   "spawn_finalBoss",
+   "final_pickMobType",
+   "final_spawnMobs",
+   "final_pushAway_timeout",
+   "fb_expand",
+   "fb_loop",
+   "fb_loreTimeout",
+   "final_initModes",
+   "final_pushAway_at",
+   "fb_unlockExit",
+   "fb_endTimeout",
+   "mode_hoppers_do",
+   "mode_orbiters_do",
+   "mode_laser_do",
+   "mode_antigravity_do",
+   "mode_antigravity_enter",
+   "mode_motionLaser_enter",
+   "mode_boulders_do",
+   "mode_blackHole_enter",
+   "mode_ring_enter",
+   "mode_seekers_do",
+   "mode_laser_enter",
+   "mode_slowZone_do",
+   "mode_blackHole_do",
+   "mode_mines_enter",
+   "final_v8_sort_random",
+   "mode_oscillation_enter",
+   "mode_ring_do",
+   "mode_mobs_do",
+   "mode_oscillation_do",
+   "mode_mines_do",
+   "mode_motionLaser_do",
+   "final_orbitalNoVelocity",
+   "final_lasers",
+   "final_boulder",
+   "final_vertex",
+   "final_mine"
+  ],
+  "missing_calls": [
+   "timeLimit"
+  ],
+  "missing_numbers": [
+   0.002,
+   16.0,
+   22.0,
+   24.0,
+   40.0,
+   80.0,
+   780.0,
+   1020.0
+  ],
+  "extra_numbers": [
+   0.004,
+   0.009,
+   0.011,
+   0.015,
+   0.12,
+   0.16,
+   0.19,
+   0.36,
+   0.84
+  ],
+  "missing_colors": [
+   "rgba(255,255,255,0.15)",
+   "rgba(255,255,255,0.17)"
+  ],
+  "score": 23,
+  "not_ported": false
+ },
+ {
+  "unit": "roundwormBoss",
+  "boss": true,
+  "js_lines": 268,
+  "c_functions": [
+   "roundwormBoss_onDamage",
+   "roundwormBoss_do",
+   "spawn_roundwormBoss",
+   "roundworm_killRing",
+   "laserMob_drawBeamW",
+   "roundworm_ring",
+   "roundworm_setup",
+   "roundworm_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0003,
+   0.02,
+   0.98,
+   1.1,
+   15.0,
+   55.0,
+   60.0,
+   74.0,
+   300.0,
+   580.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgb(255,0,77)",
+   "rgba(255,0,76,0.1)",
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 14,
+  "not_ported": false
+ },
+ {
+  "unit": "pulsarBoss",
+  "boss": true,
+  "js_lines": 117,
+  "c_functions": [
+   "pulsarBoss_fire",
+   "pulsarBoss_do",
+   "spawn_pulsarBoss",
+   "pulseBoss_fire",
+   "pulse_shape",
+   "boss_onDeath",
+   "pulse_burst",
+   "pulse_aimPoint",
+   "pulse_spinAfter",
+   "quasar_pulseField",
+   "pulse_drawCharge",
+   "pulse_drawBeam"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0,
+   2000.0
+  ],
+  "extra_numbers": [
+   1e-100,
+   0.001,
+   0.2,
+   0.983,
+   6.28,
+   30.0,
+   360.0
+  ],
+  "missing_colors": [
+   "rgba(120,0,255,0.09)",
+   "rgba(120,0,255,0.3)",
+   "rgba(120,0,255,0.4)",
+   "rgba(120,0,255,1)"
+  ],
+  "score": 13,
+  "not_ported": false
+ },
+ {
+  "unit": "roundwormBoss4",
+  "boss": true,
+  "js_lines": 217,
+  "c_functions": [
+   "roundwormBoss4_swordNone",
+   "roundwormBoss4_swordGrow",
+   "roundwormBoss4_swordWaiting",
+   "roundwormBoss4_onDamage",
+   "roundwormBoss4_do",
+   "spawn_roundwormBoss4",
+   "roundworm_killRing",
+   "roundworm_ring",
+   "roundworm_setup",
+   "roundworm_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   15.0,
+   16.0,
+   40.0,
+   55.0,
+   60.0,
+   70.0,
+   300.0,
+   1500.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgb(255,0,77)",
+   "rgba(255,0,76,0.1)",
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 12,
+  "not_ported": false
+ },
+ {
+  "unit": "shooterBoss",
+  "boss": true,
+  "js_lines": 73,
+  "c_functions": [
+   "shooterBoss_do",
+   "shooterBoss_orbitals",
+   "shooterBoss_noPowerUp_onDeath",
+   "spawn_shooterBoss",
+   "nose_set"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   6e-06,
+   4e-05,
+   0.0003,
+   0.0005,
+   0.005,
+   0.01,
+   0.05,
+   0.22,
+   40.0,
+   240.0,
+   2000.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(255,70,180)"
+  ],
+  "score": 12,
+  "not_ported": false
+ },
+ {
+  "unit": "softSlicer",
+  "boss": true,
+  "js_lines": 138,
+  "c_functions": [
+   "softSlicer_onDeath",
+   "softSlicer_do",
+   "spawn_softSlicer",
+   "softStinger_onDeath",
+   "sliceLeg_swordWaiting",
+   "softCell_group_death",
+   "softCell_unlockFrame"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   15.0,
+   55.0,
+   70.0,
+   300.0,
+   1500.0
+  ],
+  "extra_numbers": [
+   0.001,
+   30.0,
+   1000.0
+  ],
+  "missing_colors": [
+   "rgb(255,0,77)",
+   "rgba(255,0,76,0.1)",
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 11,
+  "not_ported": false
+ },
+ {
+  "unit": "launcherBoss",
+  "boss": true,
+  "js_lines": 39,
+  "c_functions": [
+   "launcherBoss_do",
+   "launcherBoss_noPowerUp_onDeath",
+   "spawn_launcherBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0001,
+   0.00015,
+   0.0022,
+   0.02,
+   0.22,
+   50.0,
+   200.0,
+   330.0,
+   420.0,
+   1000000.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(150,150,255)"
+  ],
+  "score": 11,
+  "not_ported": false
+ },
+ {
+  "unit": "quasarBoss",
+  "boss": true,
+  "js_lines": 156,
+  "c_functions": [
+   "quasarBoss_onDamage",
+   "quasarBoss_fire",
+   "quasarBoss_do",
+   "spawn_quasarBoss",
+   "reactor_cross_threshold",
+   "reactor_tick",
+   "pulseBoss_fire",
+   "pulse_shape",
+   "boss_onDeath",
+   "pulse_burst",
+   "pulse_aimPoint",
+   "pulse_spinAfter",
+   "quasar_pulseField",
+   "pulse_drawCharge",
+   "pulse_drawBeam"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0,
+   2000.0
+  ],
+  "extra_numbers": [
+   1e-100,
+   0.001,
+   0.2
+  ],
+  "missing_colors": [
+   "rgba(120,0,255,0.09)",
+   "rgba(120,0,255,0.3)",
+   "rgba(120,0,255,0.4)",
+   "rgba(120,0,255,1)"
+  ],
+  "score": 9,
+  "not_ported": false
+ },
+ {
+  "unit": "mantisBoss",
+  "boss": true,
+  "js_lines": 211,
+  "c_functions": [
+   "mantisBoss_do",
+   "mantisBoss_onDeath",
+   "spawn_mantisBoss",
+   "mantis_baby",
+   "mantis_find",
+   "mantisBaby_onHit"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.8,
+   12.0,
+   80.0
+  ],
+  "extra_numbers": [
+   0.0005,
+   0.001,
+   0.4,
+   30.0
+  ],
+  "missing_colors": [
+   "rgb(68,102,119)"
+  ],
+  "score": 8,
+  "not_ported": false
+ },
+ {
+  "unit": "pentaLaserBoss",
+  "boss": true,
+  "js_lines": 128,
+  "c_functions": [
+   "pentaLaserBoss_baby",
+   "pentaLaserBoss_onDamage",
+   "pentaLaserBoss_onDeath",
+   "pentaLaserBoss_do",
+   "spawn_pentaLaserBoss",
+   "reactor_tick",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "#0000ff",
+   "#00ff00",
+   "#8b00ff",
+   "#ff0000",
+   "#ff7f00",
+   "#ffff00"
+  ],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "softFlutter",
+  "boss": true,
+  "js_lines": 81,
+  "c_functions": [
+   "softFlutter_onDamage",
+   "softFlutter_onDeath",
+   "softFlutter_do",
+   "spawn_softFlutter",
+   "softCell_group_death",
+   "softCell_unlockFrame"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.0003,
+   0.2,
+   0.4,
+   15.0,
+   60.0,
+   1000.0
+  ],
+  "missing_colors": [],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "softStinger",
+  "boss": true,
+  "js_lines": 113,
+  "c_functions": [
+   "softStinger_onDeath",
+   "softStinger_do",
+   "spawn_softStinger",
+   "softCell_group_death",
+   "sting_draw",
+   "softCell_unlockFrame"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0036
+  ],
+  "extra_numbers": [
+   0.2,
+   3.6,
+   30.0,
+   60.0,
+   1000.0
+  ],
+  "missing_colors": [],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "powerUpBoss",
+  "boss": true,
+  "js_lines": 88,
+  "c_functions": [
+   "powerUpBoss_colors",
+   "powerUpBoss_onHit",
+   "powerUpBoss_onDeath",
+   "powerUpBoss_do",
+   "spawn_powerUpBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   17.0,
+   40.0
+  ],
+  "extra_numbers": [
+   0.001,
+   25.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "historyBoss",
+  "boss": true,
+  "js_lines": 105,
+  "c_functions": [
+   "historyBoss_follow",
+   "historyBoss_awake",
+   "historyBoss_wake",
+   "historyBoss_do",
+   "spawn_historyBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgba(205,0,255,0.1)",
+   "rgba(205,0,255,0.5)"
+  ],
+  "score": 4,
+  "not_ported": true
+ },
+ {
+  "unit": "beetleBoss",
+  "boss": true,
+  "js_lines": 144,
+  "c_functions": [
+   "beetleBoss_onDeath",
+   "beetleBoss_onDamage",
+   "beetleBoss_do",
+   "spawn_beetleBoss",
+   "stag_babiesKind",
+   "stag_pushAway",
+   "stag_babiesTick"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.005
+  ],
+  "extra_numbers": [
+   0.002,
+   0.0036,
+   0.9
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "stagBeetleBoss",
+  "boss": true,
+  "js_lines": 191,
+  "c_functions": [
+   "stagBeetleBoss_onDeath",
+   "stagBeetleBoss_onDamage",
+   "stagBeetleBoss_do",
+   "spawn_stagBeetleBoss",
+   "stag_babies",
+   "laserMob_drawBeamW",
+   "stag_pushAway",
+   "stag_babiesKind",
+   "stag_babiesTick"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.006,
+   40.0
+  ],
+  "extra_numbers": [
+   0.002,
+   0.0036
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "laserBombingBoss",
+  "boss": true,
+  "js_lines": 86,
+  "c_functions": [
+   "laserBombingBoss_do",
+   "spawn_laserBombingBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   80.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.005,
+   0.25
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "laserLayerBoss",
+  "boss": true,
+  "js_lines": 173,
+  "c_functions": [
+   "laserLayerBoss_add",
+   "laserLayerBoss_onDamage",
+   "laserLayerBoss_do",
+   "spawn_laserLayerBoss",
+   "laserLayer_drawLit",
+   "laserLayer_shift",
+   "laserLayer_drawFading",
+   "boss_onDeath",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.02,
+   0.1
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "laserBoss",
+  "boss": true,
+  "js_lines": 81,
+  "c_functions": [
+   "laserBoss_laserArray",
+   "laserBoss_do",
+   "spawn_laserBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0,
+   2000.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.005
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "laserScanBoss",
+  "boss": true,
+  "js_lines": 73,
+  "c_functions": [
+   "laserScanBoss_onDamage",
+   "laserScanBoss_do",
+   "spawn_laserScanBoss",
+   "reactor_cross_threshold",
+   "reactor_tick",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   80.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.12,
+   12.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "slashBoss",
+  "boss": true,
+  "js_lines": 126,
+  "c_functions": [
+   "slashBoss_laserSword",
+   "slashBoss_sword_here",
+   "slashBoss_slash",
+   "slashBoss_grow",
+   "slashBoss_waiting",
+   "slashBoss_do",
+   "spawn_slashBoss",
+   "sword_drawBeam",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0,
+   80.0,
+   1500.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "defendingBoss",
+  "boss": true,
+  "js_lines": 153,
+  "c_functions": [
+   "defendingBoss_onDamage",
+   "defendingBoss_onDeath",
+   "defendingBoss_do",
+   "spawn_defendingBoss",
+   "reactor_cross_threshold",
+   "shieldingBoss_onDeath",
+   "stag_pushAway",
+   "shieldBoss_cycle",
+   "reactor_tick",
+   "shieldBoss_wideShield"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.001,
+   0.05,
+   0.13,
+   2000.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "dragonFlyBoss",
+  "boss": true,
+  "js_lines": 90,
+  "c_functions": [
+   "dragonFlyBoss_onDeath",
+   "dragonFlyBoss_do",
+   "spawn_dragonFlyBoss",
+   "snake_buildTail"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.9,
+   160.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "iceBlockBoss",
+  "boss": true,
+  "js_lines": 169,
+  "c_functions": [
+   "iceBlockBoss_onDamage",
+   "iceBlockBoss_do",
+   "spawn_iceBlockBoss",
+   "blockBoss_drawBeams",
+   "blockBoss_beamPush",
+   "blockBoss_tick30",
+   "iceField_do",
+   "blockBoss_chase",
+   "blockBoss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.1,
+   0.2
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "spawnerBoss",
+  "boss": true,
+  "js_lines": 82,
+  "c_functions": [
+   "spawnerBoss_doAwake",
+   "spawnerBoss_do",
+   "spawnerBoss_onDeath",
+   "spawnerBoss_onHit",
+   "spawn_spawnerBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.2,
+   50.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "suckerBoss",
+  "boss": true,
+  "js_lines": 117,
+  "c_functions": [
+   "suckerBoss_onDeath",
+   "suckerBoss_do",
+   "spawn_suckerBoss",
+   "sucker_drawPull"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   1.5e-05,
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "spiderBoss",
+  "boss": true,
+  "js_lines": 84,
+  "c_functions": [
+   "spawn_spiderBoss",
+   "spiderBoss23_core",
+   "sb4_find",
+   "spiderBoss23_do",
+   "spiderBoss4_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   0.0015,
+   0.4
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "spiderBoss2",
+  "boss": true,
+  "js_lines": 82,
+  "c_functions": [
+   "spawn_spiderBoss2",
+   "spiderBoss23_finish",
+   "spiderBoss23_core",
+   "sb4_find",
+   "spiderBoss23_do",
+   "spiderBoss4_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   12.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.4
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "spiderBoss4",
+  "boss": true,
+  "js_lines": 123,
+  "c_functions": [
+   "spiderBoss4_ring",
+   "spiderBoss4_onDamage",
+   "spiderBoss4_do",
+   "spiderBoss4_onDeath",
+   "spawn_spiderBoss4",
+   "sb4_find"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.001,
+   40.0
+  ],
+  "extra_numbers": [
+   0.4
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "hydraBoss",
+  "boss": true,
+  "js_lines": 124,
+  "c_functions": [
+   "hydraBoss_ring",
+   "hydraBoss_onDamage",
+   "hydraBoss_do",
+   "hydraBoss_onDeath",
+   "spawn_hydraBoss",
+   "hydra_push_target",
+   "hydra_state",
+   "hydra_live"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   24.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "#444"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "hydraBoss2",
+  "boss": true,
+  "js_lines": 125,
+  "c_functions": [
+   "hydraBoss2_ring",
+   "hydraBoss2_onDamage",
+   "hydraBoss2_onDeath",
+   "hydraBoss2_do",
+   "spawn_hydraBoss2",
+   "hydra_find",
+   "hydra_mobById"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   24.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "#444"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "tendrilBoss3",
+  "boss": true,
+  "js_lines": 95,
+  "c_functions": [
+   "tendrilBoss3_ring",
+   "tendrilBoss3_onDamage",
+   "tendrilBoss3_do",
+   "tendrilBoss3_onDeath",
+   "spawn_tendrilBoss3",
+   "tb3_attach"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "#378e9dff"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "laserTargetingBoss",
+  "boss": true,
+  "js_lines": 82,
+  "c_functions": [
+   "laserTargetingBoss_do",
+   "spawn_laserTargetingBoss",
+   "laserMob_drawBeam",
+   "boss_onDeath",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0,
+   80.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "snakeBoss",
+  "boss": true,
+  "js_lines": 244,
+  "c_functions": [
+   "snakeBoss_redMode",
+   "snakeBoss_blueMode",
+   "snakeBoss_onDamage",
+   "snakeBoss_onDeath",
+   "snakeBoss_do",
+   "spawn_snakeBoss",
+   "snake_scaleFrame",
+   "snake_find",
+   "snake_unshift",
+   "snake_deathFrame",
+   "snake_rayHitsPlayer",
+   "snake_move",
+   "snake_eatenGraphic",
+   "snake_eatenDo"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   37.0
+  ],
+  "extra_numbers": [
+   0.001,
+   1000.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "sprayBoss",
+  "boss": true,
+  "js_lines": 91,
+  "c_functions": [
+   "sprayBoss_onDamage",
+   "sprayBoss_normal",
+   "sprayBoss_burstFire",
+   "spawn_sprayBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0,
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "bounceBoss",
+  "boss": true,
+  "js_lines": 63,
+  "c_functions": [
+   "bounceBoss_onDamage",
+   "bounceBoss_do",
+   "spawn_bounceBoss",
+   "reactor_bounce_move",
+   "boss_onDeath",
+   "reactor_bounce_moveK"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   80.0
+  ],
+  "extra_numbers": [
+   0.001,
+   12.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "timeSkipBoss",
+  "boss": true,
+  "js_lines": 60,
+  "c_functions": [
+   "timeSkipBoss_skipFrame",
+   "timeSkipBoss_cameraFrame",
+   "timeSkipBoss_do",
+   "spawn_timeSkipBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   1000.0
+  ],
+  "missing_colors": [
+   "#fff"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "tubeWormBoss",
+  "boss": true,
+  "js_lines": 143,
+  "c_functions": [
+   "tubeWormBoss_onDeath",
+   "tubeWormBoss_onDamage",
+   "tubeWormBoss_do",
+   "spawn_tubeWormBoss",
+   "tubeWorm_fade",
+   "tubeWorm_hits",
+   "reactor_tick",
+   "tubeWorm_draw",
+   "tubeWorm_update",
+   "tubeWorm_holdTail",
+   "tubeWorm_reset"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001,
+   0.3
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "snakeSpitBoss",
+  "boss": true,
+  "js_lines": 103,
+  "c_functions": [
+   "snakeSpitBoss_do",
+   "spawn_snakeSpitBoss",
+   "snake_buildTail",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   1.5e-05,
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "tetherBoss",
+  "boss": true,
+  "js_lines": 97,
+  "c_functions": [
+   "tetherBoss_babies",
+   "tetherBoss_onDamage",
+   "tetherBoss_onDeath",
+   "tetherBoss_do",
+   "spawn_tetherBoss",
+   "stag_babiesKind",
+   "tether_orbitals_later",
+   "tether_pin",
+   "stag_babiesTick"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   0.002,
+   0.0036
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "cellBoss",
+  "boss": true,
+  "js_lines": 73,
+  "c_functions": [
+   "cellBoss_split",
+   "cellBoss_onHit",
+   "cellBoss_onDamage",
+   "cellBoss_onDeath",
+   "cellBoss_do",
+   "spawn_cellBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   642.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "softBody",
+  "boss": true,
+  "js_lines": 77,
+  "c_functions": [
+   "softBody_onDamage",
+   "softBody_onDeath",
+   "softBody_do",
+   "spawn_softBody",
+   "softCell_group_death",
+   "softCell_unlockFrame"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   60.0,
+   1000.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "spiderBoss3",
+  "boss": true,
+  "js_lines": 88,
+  "c_functions": [
+   "spawn_spiderBoss3",
+   "spiderBoss23_finish",
+   "spiderBoss23_core",
+   "sb4_find",
+   "spiderBoss23_do",
+   "spiderBoss4_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   0.4
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "tendrilBoss",
+  "boss": true,
+  "js_lines": 94,
+  "c_functions": [
+   "tendrilBoss_ring",
+   "tendrilBoss_onDamage",
+   "tendrilBoss_onDeath",
+   "tendrilBoss_do",
+   "spawn_tendrilBoss",
+   "tendril_find",
+   "tendril_target"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "blinkBoss",
+  "boss": true,
+  "js_lines": 61,
+  "c_functions": [
+   "spawn_blinkBoss",
+   "blinkBossReal_do",
+   "blinkBossReal_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.002,
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "kingSnakeBoss",
+  "boss": true,
+  "js_lines": 243,
+  "c_functions": [
+   "kingSnakeBoss_onDamage",
+   "kingSnakeBoss_onDeath",
+   "kingSnakeBoss_do",
+   "spawn_kingSnakeBoss",
+   "ks_mode",
+   "ks_of",
+   "ks_unshift",
+   "ks_releaseTick",
+   "ks_move",
+   "ks_rayHitsPlayer",
+   "ks_resetHistory",
+   "ks_scaleOnce",
+   "snake_eatenGraphic",
+   "snake_eatenDo"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   37.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "timeBoss",
+  "boss": true,
+  "js_lines": 69,
+  "c_functions": [
+   "timeBoss_skipFrame",
+   "timeBoss_onDamage",
+   "timeBoss_deathFrame",
+   "timeBoss_onDeath",
+   "timeBoss_do",
+   "spawn_timeBoss",
+   "reactor_tick",
+   "reactor_bounce_moveK"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   12.0,
+   1000.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "mineBoss",
+  "boss": true,
+  "js_lines": 77,
+  "c_functions": [
+   "mineBoss_onDamage",
+   "mineBoss_onDeath",
+   "mineBoss_do",
+   "spawn_mineBoss",
+   "reactor_tick",
+   "reactor_bounce_move",
+   "reactor_bounce_moveK"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.001
+  ],
+  "extra_numbers": [
+   12.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "sneakBoss",
+  "boss": true,
+  "js_lines": 96,
+  "c_functions": [
+   "sneakBoss_cloak",
+   "sneakBoss_deCloak",
+   "sneakBoss_onDeath",
+   "sneakBoss_onDamage",
+   "sneakBoss_do",
+   "spawn_sneakBoss",
+   "sneak_clearBadStatus"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.001,
+   5000.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "grenadierBoss",
+  "boss": true,
+  "js_lines": 53,
+  "c_functions": [
+   "grenadierBoss_deathGrenades",
+   "grenadierBoss_onDeath",
+   "grenadierBoss_onDamage",
+   "grenadierBoss_do",
+   "spawn_grenadierBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   80.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "shieldingBoss",
+  "boss": true,
+  "js_lines": 100,
+  "c_functions": [
+   "shieldingBoss_onDamage",
+   "shieldingBoss_onDeath",
+   "shieldingBoss_do",
+   "spawn_shieldingBoss",
+   "shieldBoss_cycle",
+   "shieldBoss_wideShield"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   2000.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "streamBoss",
+  "boss": true,
+  "js_lines": 70,
+  "c_functions": [
+   "streamBoss_spit",
+   "streamBoss_do",
+   "spawn_streamBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   1.5e-05,
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "tetherBoss4",
+  "boss": true,
+  "js_lines": 93,
+  "c_functions": [
+   "tetherBoss4_babies",
+   "tetherBoss4_onDamage",
+   "tetherBoss4_onDeath",
+   "tetherBoss4_do",
+   "spawn_tetherBoss4",
+   "stag_babiesKind",
+   "tether_orbitals_later",
+   "tether_pin",
+   "stag_babiesTick"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   0.0036
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "orbitalBoss",
+  "boss": true,
+  "js_lines": 40,
+  "c_functions": [
+   "spawn_orbitalBoss",
+   "orbitalBossReal_do",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0,
+   80.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "powerUpBossBaby",
+  "boss": true,
+  "js_lines": 71,
+  "c_functions": [
+   "powerUpBossBaby_onHit",
+   "powerUpBossBaby_onDeath",
+   "powerUpBossBaby_do",
+   "spawn_powerUpBossBaby"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   17.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "hopMotherBoss",
+  "boss": true,
+  "js_lines": 29,
+  "c_functions": [
+   "hopMotherBoss_do",
+   "spawn_hopMotherBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "revolutionBoss",
+  "boss": true,
+  "js_lines": 90,
+  "c_functions": [
+   "revolutionBoss_invulnerable",
+   "revolutionBoss_laserSword",
+   "revolutionBoss_do",
+   "spawn_revolutionBoss",
+   "sword_drawBeam",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "bomberBoss",
+  "boss": true,
+  "js_lines": 41,
+  "c_functions": [
+   "bomberBoss_do",
+   "spawn_bomberBoss",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "fabricatorBoss",
+  "boss": true,
+  "js_lines": 77,
+  "c_functions": [
+   "fabricatorBoss_fireRing",
+   "fabricatorBoss_onDamage",
+   "fabricatorBoss_onDeath",
+   "fabricatorBoss_do",
+   "spawn_fabricatorBoss",
+   "reactor_tick"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "conductorBoss",
+  "boss": true,
+  "js_lines": 55,
+  "c_functions": [
+   "conductorBoss_flash",
+   "conductorBoss_do",
+   "spawn_conductorBoss",
+   "point_in_or_near_poly",
+   "boss_onDeath"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "blockBoss",
+  "boss": true,
+  "js_lines": 99,
+  "c_functions": [
+   "blockBoss_beamPush",
+   "blockBoss_drawBeams",
+   "blockBoss_onDeath",
+   "blockBoss_tick30",
+   "blockBoss_chase",
+   "blockBoss_do",
+   "spawn_blockBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "growBoss",
+  "boss": true,
+  "js_lines": 65,
+  "c_functions": [
+   "growBoss_setBuffed",
+   "growBoss_onDeath",
+   "growBoss_do",
+   "spawn_growBoss"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "spiker",
+  "boss": false,
+  "js_lines": 125,
+  "c_functions": [],
+  "missing_calls": [
+   "checkStatus",
+   "damageScale",
+   "distanceToPlayer2",
+   "gravity",
+   "playerPosRandomY",
+   "seePlayerCheck",
+   "sword"
+  ],
+  "missing_numbers": [
+   2e-05,
+   0.0015,
+   0.0032,
+   0.01,
+   0.03,
+   0.05,
+   0.06,
+   0.07,
+   0.1,
+   0.3,
+   0.9,
+   1.08,
+   15.0,
+   20.0,
+   30.0,
+   35.0,
+   55.0,
+   60.0,
+   70.0,
+   120.0,
+   150.0,
+   200.0,
+   300.0,
+   800.0,
+   1500.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(0,200,180)",
+   "rgba(100,100,255,0.1)",
+   "rgba(100,100,255,0.5)",
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 57,
+  "not_ported": false
+ },
+ {
+  "unit": "pitcher3",
+  "boss": false,
+  "js_lines": 68,
+  "c_functions": [
+   "spawn_pitcher3",
+   "pitcher_do"
+  ],
+  "missing_calls": [
+   "attraction",
+   "checkStatus",
+   "healthBar3",
+   "seePlayerByLookingAt"
+  ],
+  "missing_numbers": [
+   2e-05,
+   0.01,
+   12.0,
+   20.0,
+   120.0,
+   240.0,
+   540.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 23,
+  "not_ported": true
+ },
+ {
+  "unit": "hopperBaby",
+  "boss": false,
+  "js_lines": 62,
+  "c_functions": [
+   "spawn_hopperBaby",
+   "hopper_do",
+   "hopper_doCommon"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0015,
+   0.04,
+   0.08,
+   0.2,
+   32.0,
+   40.0,
+   80.0,
+   120.0,
+   150.0
+  ],
+  "extra_numbers": [
+   0.06,
+   0.3,
+   1.5,
+   30.0,
+   200.0,
+   350.0
+  ],
+  "missing_colors": [],
+  "score": 15,
+  "not_ported": false
+ },
+ {
+  "unit": "bullet",
+  "boss": false,
+  "js_lines": 24,
+  "c_functions": [
+   "bullet_onHit",
+   "spawn_bullet"
+  ],
+  "missing_calls": [
+   "gravity",
+   "timeLimit"
+  ],
+  "missing_numbers": [
+   4e-05,
+   0.001,
+   0.8,
+   220.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(255,0,0)"
+  ],
+  "score": 13,
+  "not_ported": false
+ },
+ {
+  "unit": "shield",
+  "boss": false,
+  "js_lines": 62,
+  "c_functions": [
+   "shield_do",
+   "shield_onDeath",
+   "spawn_shield"
+  ],
+  "missing_calls": [
+   "alertNearByMobs",
+   "checkStatus"
+  ],
+  "missing_numbers": [
+   1e-05,
+   0.1,
+   0.4
+  ],
+  "extra_numbers": [
+   0.01
+  ],
+  "missing_colors": [
+   "#222"
+  ],
+  "score": 13,
+  "not_ported": true
+ },
+ {
+  "unit": "blockMob",
+  "boss": false,
+  "js_lines": 75,
+  "c_functions": [
+   "blockMob_normalDo",
+   "blockMob_do",
+   "blockMob_onDeath",
+   "spawn_blockMob",
+   "iceField_do"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.00012,
+   0.0003,
+   1.25,
+   3.5,
+   40.0,
+   70.0,
+   120.0,
+   150.0
+  ],
+  "extra_numbers": [
+   0.1,
+   0.2
+  ],
+  "missing_colors": [
+   "#999"
+  ],
+  "score": 11,
+  "not_ported": false
+ },
+ {
+  "unit": "groupShield",
+  "boss": false,
+  "js_lines": 40,
+  "c_functions": [
+   "spawn_groupShield",
+   "shield_do"
+  ],
+  "missing_calls": [
+   "alertNearByMobs",
+   "checkStatus"
+  ],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   0.01,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 11,
+  "not_ported": false
+ },
+ {
+  "unit": "sliceSpiderLeg",
+  "boss": false,
+  "js_lines": 123,
+  "c_functions": [
+   "sliceSpiderLeg_onHit",
+   "sliceSpiderLeg_onDamage",
+   "sliceSpiderLeg_swordGrow",
+   "sliceSpiderLeg_swordWaiting",
+   "sliceSpiderLeg_do",
+   "spawn_sliceSpiderLeg",
+   "sliceLeg_swordWaiting"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   55.0,
+   60.0,
+   70.0,
+   300.0,
+   1500.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgb(255,0,77)",
+   "rgba(255,0,76,0.1)",
+   "rgba(80,0,255,0.5)"
+  ],
+  "score": 9,
+  "not_ported": false
+ },
+ {
+  "unit": "slasher3",
+  "boss": false,
+  "js_lines": 106,
+  "c_functions": [
+   "spawn_slasher3",
+   "sl34_waiting",
+   "sl34_do",
+   "sl34_grow",
+   "sls_setVelocity",
+   "sls_canStrike",
+   "sls_hitSpear"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0012,
+   55.0,
+   70.0,
+   300.0
+  ],
+  "extra_numbers": [
+   0.2,
+   0.7,
+   0.98,
+   1.2,
+   25.0
+  ],
+  "missing_colors": [],
+  "score": 9,
+  "not_ported": false
+ },
+ {
+  "unit": "hopMother",
+  "boss": false,
+  "js_lines": 53,
+  "c_functions": [
+   "hopMother_do",
+   "spawn_hopMother"
+  ],
+  "missing_calls": [
+   "healthBar3"
+  ],
+  "missing_numbers": [
+   0.00096,
+   0.07,
+   0.2
+  ],
+  "extra_numbers": [
+   0.96
+  ],
+  "missing_colors": [],
+  "score": 8,
+  "not_ported": false
+ },
+ {
+  "unit": "ball",
+  "boss": false,
+  "js_lines": 43,
+  "c_functions": [
+   "ball_onHit",
+   "ball_do",
+   "spawn_ball"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   5e-05,
+   1.01
+  ],
+  "extra_numbers": [
+   0.04,
+   0.3,
+   12.0,
+   36.0
+  ],
+  "missing_colors": [
+   "#f55"
+  ],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "pulsar",
+  "boss": false,
+  "js_lines": 116,
+  "c_functions": [
+   "pulsar_canSeeTarget",
+   "pulsar_do",
+   "spawn_pulsar",
+   "pulse_burst",
+   "pulse_aimPoint",
+   "pulse_spinAfter",
+   "pulse_drawCharge",
+   "pulse_drawBeam",
+   "pulse_shape"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.002,
+   40.0
+  ],
+  "extra_numbers": [
+   1e-100
+  ],
+  "missing_colors": [
+   "rgba(255,0,100,0.09)",
+   "rgba(255,0,100,0.3)",
+   "rgba(255,0,100,0.4)",
+   "rgba(255,0,100,1)"
+  ],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "slasher4",
+  "boss": false,
+  "js_lines": 109,
+  "c_functions": [
+   "spawn_slasher4",
+   "sl34_waiting",
+   "sl34_do",
+   "sl34_grow",
+   "sls_setVelocity",
+   "sls_canStrike",
+   "sls_hitSpear"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0065,
+   40.0,
+   55.0,
+   70.0,
+   300.0
+  ],
+  "extra_numbers": [
+   0.9,
+   6.5
+  ],
+  "missing_colors": [],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "ghoster",
+  "boss": false,
+  "js_lines": 84,
+  "c_functions": [
+   "ghoster_onHit",
+   "ghoster_do",
+   "spawn_ghoster"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0001,
+   0.00018,
+   0.0002,
+   2000000.0
+  ],
+  "extra_numbers": [
+   0.0003,
+   0.18,
+   255.0
+  ],
+  "missing_colors": [],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "launchPusher",
+  "boss": false,
+  "js_lines": 60,
+  "c_functions": [
+   "launchPusher_push",
+   "launchPusher_do",
+   "spawn_launchPusher"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0048,
+   0.15,
+   0.8,
+   1000.0
+  ],
+  "extra_numbers": [
+   0.14,
+   4.8
+  ],
+  "missing_colors": [
+   "rgb(100,100,100,0.05)"
+  ],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "freezer",
+  "boss": false,
+  "js_lines": 66,
+  "c_functions": [
+   "freezer_onDeath",
+   "freezer_do",
+   "spawn_freezer"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0012,
+   0.005,
+   0.2,
+   40.0,
+   200.0
+  ],
+  "extra_numbers": [
+   1.2,
+   15.0
+  ],
+  "missing_colors": [],
+  "score": 7,
+  "not_ported": false
+ },
+ {
+  "unit": "sniperBullet",
+  "boss": false,
+  "js_lines": 39,
+  "c_functions": [
+   "sniperBullet_onHit",
+   "sniperBullet_onDeath",
+   "sniperBullet_do",
+   "spawn_sniperBullet"
+  ],
+  "missing_calls": [
+   "timeLimit"
+  ],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgba(255,0,155,0.5)"
+  ],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "launcherOne",
+  "boss": false,
+  "js_lines": 30,
+  "c_functions": [
+   "launcherOne_do",
+   "spawn_launcherOne"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   5e-05,
+   0.0005,
+   0.0012,
+   40.0,
+   840.0
+  ],
+  "extra_numbers": [
+   1.2
+  ],
+  "missing_colors": [],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "freezeGrenade",
+  "boss": false,
+  "js_lines": 68,
+  "c_functions": [
+   "freezeGrenade_do",
+   "freezeGrenade_onDeath",
+   "freezeGrenade_onHit",
+   "spawn_freezeGrenade",
+   "freezeField_do"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   4e-05,
+   0.8,
+   40.0
+  ],
+  "extra_numbers": [
+   0.1,
+   0.2
+  ],
+  "missing_colors": [
+   "rgb(0,0,255)"
+  ],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "seeker",
+  "boss": false,
+  "js_lines": 26,
+  "c_functions": [
+   "seeker_do",
+   "seeker_onHit",
+   "spawn_seeker"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   1.5e-05,
+   0.00017,
+   0.01,
+   90.0,
+   420.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgba(255,0,255,1)"
+  ],
+  "score": 6,
+  "not_ported": false
+ },
+ {
+  "unit": "springer",
+  "boss": false,
+  "js_lines": 45,
+  "c_functions": [
+   "springer_do",
+   "spawn_springer"
+  ],
+  "missing_calls": [
+   "removeCons"
+  ],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "sniperSpiderLeg",
+  "boss": false,
+  "js_lines": 62,
+  "c_functions": [
+   "sniperSpiderLeg_do",
+   "spawn_sniperSpiderLeg"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.004,
+   0.01
+  ],
+  "extra_numbers": [
+   0.001,
+   0.04,
+   20.0
+  ],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "stinger",
+  "boss": false,
+  "js_lines": 81,
+  "c_functions": [
+   "stinger_do",
+   "spawn_stinger",
+   "sting_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0036
+  ],
+  "extra_numbers": [
+   0.0003,
+   0.7,
+   3.6,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "laserLayer",
+  "boss": false,
+  "js_lines": 133,
+  "c_functions": [
+   "laserLayer_shift",
+   "laserLayer_addLaser",
+   "laserLayer_drawLit",
+   "laserLayer_drawFading",
+   "laserLayer_fireLaser",
+   "laserLayer_drift",
+   "laserLayer_do",
+   "spawn_laserLayer",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0014,
+   40.0
+  ],
+  "extra_numbers": [
+   0.02,
+   0.1,
+   1.4
+  ],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "bounceBullet",
+  "boss": false,
+  "js_lines": 25,
+  "c_functions": [
+   "bounceBullet_do",
+   "bounceBullet_onHit",
+   "spawn_bounceBullet"
+  ],
+  "missing_calls": [
+   "timeLimit"
+  ],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "grenade",
+  "boss": false,
+  "js_lines": 47,
+  "c_functions": [
+   "grenade_onHit",
+   "grenade_onDeath",
+   "grenade_do",
+   "spawn_grenade"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   4e-05,
+   0.8,
+   60.0,
+   90.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(215,0,190)"
+  ],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "exploder",
+  "boss": false,
+  "js_lines": 28,
+  "c_functions": [
+   "exploder_onHit",
+   "exploder_do",
+   "spawn_exploder"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0013,
+   40.0
+  ],
+  "extra_numbers": [
+   0.13,
+   0.45,
+   1.3
+  ],
+  "missing_colors": [],
+  "score": 5,
+  "not_ported": false
+ },
+ {
+  "unit": "hopBullet",
+  "boss": false,
+  "js_lines": 37,
+  "c_functions": [
+   "hopBullet_do",
+   "hopBullet_onHit",
+   "spawn_hopBullet"
+  ],
+  "missing_calls": [
+   "timeLimit"
+  ],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "flutter",
+  "boss": false,
+  "js_lines": 49,
+  "c_functions": [
+   "flutter_do",
+   "spawn_flutter"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.002
+  ],
+  "extra_numbers": [
+   0.0003,
+   0.2,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "stabber",
+  "boss": false,
+  "js_lines": 71,
+  "c_functions": [
+   "stabber_setSpike",
+   "stabber_do",
+   "stabber_onDeath",
+   "stabber_build",
+   "stabber_probe_setSpike",
+   "spawn_stabber"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   12.0,
+   25.0,
+   80.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(220,50,205)"
+  ],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "sniper",
+  "boss": false,
+  "js_lines": 94,
+  "c_functions": [
+   "sniper_do",
+   "spawn_sniper",
+   "nose_set",
+   "nose_aim",
+   "nose_cloak",
+   "nose_spawn_common"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001,
+   25.0,
+   50.0,
+   250.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "mortar",
+  "boss": false,
+  "js_lines": 101,
+  "c_functions": [
+   "mortar_deathGrenades",
+   "mortar_onDeath",
+   "mortar_do",
+   "spawn_mortar",
+   "nose_set",
+   "nose_aim",
+   "nose_cloak",
+   "nose_spawn_common"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   25.0,
+   50.0,
+   250.0
+  ],
+  "missing_colors": [],
+  "score": 4,
+  "not_ported": false
+ },
+ {
+  "unit": "zombie",
+  "boss": false,
+  "js_lines": 125,
+  "c_functions": [
+   "zombie_lookForTargets",
+   "zombie_healthBar",
+   "zombie_hit",
+   "zombie_attack",
+   "zombie_do",
+   "spawn_zombie"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.99,
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "hopper",
+  "boss": false,
+  "js_lines": 41,
+  "c_functions": [
+   "hopper_doCommon",
+   "hopper_do",
+   "spawn_hopper"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0015
+  ],
+  "extra_numbers": [
+   1.5,
+   350.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "hopEgg",
+  "boss": false,
+  "js_lines": 53,
+  "c_functions": [
+   "hopEgg_do",
+   "spawn_hopEgg"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgba(50,180,180,0.45)"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "sucker",
+  "boss": false,
+  "js_lines": 64,
+  "c_functions": [
+   "sucker_drawDark",
+   "sucker_drawPull",
+   "sucker_do",
+   "spawn_sucker"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.015,
+   40.0
+  ],
+  "extra_numbers": [
+   15.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "focuser",
+  "boss": false,
+  "js_lines": 66,
+  "c_functions": [
+   "focuser_onDamage",
+   "focuser_do",
+   "spawn_focuser"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0,
+   40.0
+  ],
+  "extra_numbers": [
+   0.6
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "quadLaser",
+  "boss": false,
+  "js_lines": 72,
+  "c_functions": [
+   "quadLaser_do",
+   "spawn_quadLaser",
+   "laserMob_drawBeam",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.005,
+   80.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [
+   "rgb(255,0,50,0.7)"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "striker",
+  "boss": false,
+  "js_lines": 56,
+  "c_functions": [
+   "striker_onDamage",
+   "striker_do",
+   "spawn_striker"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   30.0,
+   60.0
+  ],
+  "extra_numbers": [
+   90.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "mine",
+  "boss": false,
+  "js_lines": 46,
+  "c_functions": [
+   "mine_do",
+   "spawn_mine"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [
+   "rgba(80,220,190,0.45)"
+  ],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "slasher2",
+  "boss": false,
+  "js_lines": 93,
+  "c_functions": [
+   "spawn_slasher2",
+   "sl2s_waiting",
+   "sl2s_do",
+   "sl2s_grow",
+   "sls_canStrike",
+   "sls_hitSword",
+   "sl2s_slash"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   55.0,
+   70.0,
+   300.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "spawns",
+  "boss": false,
+  "js_lines": 21,
+  "c_functions": [
+   "spawns_onHit",
+   "spawns_do",
+   "spawn_spawns"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0001,
+   80.0
+  ],
+  "extra_numbers": [
+   0.1
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "wireFoot",
+  "boss": false,
+  "js_lines": 41,
+  "c_functions": [
+   "wireFoot_do",
+   "spawn_wireFoot",
+   "wire_limb_do",
+   "wire_limb_spawn",
+   "wire_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   16.0
+  ],
+  "extra_numbers": [
+   18.0,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 3,
+  "not_ported": false
+ },
+ {
+  "unit": "darkMatter",
+  "boss": false,
+  "js_lines": 95,
+  "c_functions": [
+   "darkMatter_onDeath",
+   "darkMatter_do",
+   "spawn_darkMatter"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   12.0
+  ],
+  "extra_numbers": [
+   1.4
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "WIMP",
+  "boss": false,
+  "js_lines": 55,
+  "c_functions": [
+   "spawn_WIMP",
+   "wimp_do",
+   "wimp_wake",
+   "wimp_awake"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   200.0
+  ],
+  "extra_numbers": [
+   0.12
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "bigSucker",
+  "boss": false,
+  "js_lines": 69,
+  "c_functions": [
+   "bigSucker_do",
+   "spawn_bigSucker",
+   "sucker_drawDark",
+   "sucker_drawPull"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.009,
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "stingWinger",
+  "boss": false,
+  "js_lines": 97,
+  "c_functions": [
+   "stingWinger_do",
+   "spawn_stingWinger",
+   "sting_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.9
+  ],
+  "missing_colors": [
+   "rgb(0,76,89)"
+  ],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "laser",
+  "boss": false,
+  "js_lines": 63,
+  "c_functions": [
+   "laser_mob_do",
+   "spawn_laser",
+   "laserMob_drawBeam",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0015
+  ],
+  "extra_numbers": [
+   1.5
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "dodger",
+  "boss": false,
+  "js_lines": 91,
+  "c_functions": [
+   "dodger_onDamage",
+   "dodger_onHit",
+   "dodger_do",
+   "spawn_dodger"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   2.1,
+   300.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "slasher5",
+  "boss": false,
+  "js_lines": 68,
+  "c_functions": [
+   "slasher5_spear",
+   "slasher5_do",
+   "spawn_slasher5",
+   "sword_drawBeam"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.009,
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "sneakyStriker",
+  "boss": false,
+  "js_lines": 114,
+  "c_functions": [
+   "sneakyStriker_onDamage",
+   "sneakyStriker_do",
+   "spawn_sneakyStriker",
+   "sneaker_cloak",
+   "sneak_clearBadStatus"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "snakeBody",
+  "boss": false,
+  "js_lines": 29,
+  "c_functions": [
+   "snakeBody_do",
+   "snakeBody_deathTimeout",
+   "snakeBody_onDeath",
+   "spawn_snakeBody"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0001
+  ],
+  "extra_numbers": [
+   0.1
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "orbital",
+  "boss": false,
+  "js_lines": 38,
+  "c_functions": [
+   "orbital_do",
+   "spawn_orbital"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.01,
+   200.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "wireKnee",
+  "boss": false,
+  "js_lines": 43,
+  "c_functions": [
+   "wireKnee_do",
+   "spawn_wireKnee",
+   "wire_limb_do",
+   "wire_limb_spawn",
+   "wire_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   18.0,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "wireKneeLeft",
+  "boss": false,
+  "js_lines": 43,
+  "c_functions": [
+   "wireKneeLeft_do",
+   "spawn_wireKneeLeft",
+   "wire_limb_do",
+   "wire_limb_spawn",
+   "wire_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   18.0,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "wireFootLeft",
+  "boss": false,
+  "js_lines": 41,
+  "c_functions": [
+   "wireFootLeft_do",
+   "spawn_wireFootLeft",
+   "wire_limb_do",
+   "wire_limb_spawn",
+   "wire_draw"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   18.0,
+   30.0
+  ],
+  "missing_colors": [],
+  "score": 2,
+  "not_ported": false
+ },
+ {
+  "unit": "starter",
+  "boss": false,
+  "js_lines": 16,
+  "c_functions": [
+   "starter_do",
+   "spawn_starter"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.0005
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "hallucinationMob",
+  "boss": false,
+  "js_lines": 48,
+  "c_functions": [
+   "hallucinationMob_onDeath",
+   "hallucinationMob_do",
+   "spawn_hallucinationMob"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "hopsploder",
+  "boss": false,
+  "js_lines": 44,
+  "c_functions": [
+   "hopsploder_do",
+   "spawn_hopsploder",
+   "hopper_doCommon"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.004
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "spinner",
+  "boss": false,
+  "js_lines": 42,
+  "c_functions": [
+   "spinner_spin",
+   "spinner_look",
+   "spinner_do",
+   "spawn_spinner"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "tendrilBody",
+  "boss": false,
+  "js_lines": 16,
+  "c_functions": [
+   "tendrilBody_do",
+   "spawn_tendrilBody"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   0.001
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "slasherSpiderLeg",
+  "boss": false,
+  "js_lines": 102,
+  "c_functions": [
+   "slasherSpiderLeg_laserSpear",
+   "slasherSpiderLeg_swordGrow",
+   "slasherSpiderLeg_swordWaiting",
+   "slasherSpiderLeg_do",
+   "slasherSpiderLeg_onDamage",
+   "spawn_slasherSpiderLeg",
+   "sword_drawBeam"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.001
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "slicer",
+  "boss": false,
+  "js_lines": 170,
+  "c_functions": [
+   "slicer_swordWaiting",
+   "slicer_swordGrow",
+   "slicer_onDamage",
+   "slicer_onHit",
+   "slicer_do",
+   "spawn_slicer",
+   "sls_hitSpear",
+   "sls_setVelocity",
+   "sword_drawBeam"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   2.1
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "sneaker",
+  "boss": false,
+  "js_lines": 74,
+  "c_functions": [
+   "sneaker_cloak",
+   "sneaker_onDamage",
+   "sneaker_do",
+   "spawn_sneaker",
+   "sneak_clearBadStatus"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   600.0
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "bomb",
+  "boss": false,
+  "js_lines": 50,
+  "c_functions": [
+   "bomb_onHit",
+   "bomb_onDeath",
+   "bomb_do",
+   "spawn_bomb"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   0.0009
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "launcher",
+  "boss": false,
+  "js_lines": 29,
+  "c_functions": [
+   "launcher_do",
+   "spawn_launcher"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "grenadier",
+  "boss": false,
+  "js_lines": 62,
+  "c_functions": [
+   "grenadier_do",
+   "spawn_grenadier"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [
+   40.0
+  ],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "wireHead",
+  "boss": false,
+  "js_lines": 57,
+  "c_functions": [
+   "wireHead_do",
+   "spawn_wireHead",
+   "wire_draw",
+   "wire_setPlayerVelocity"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [
+   18.0
+  ],
+  "missing_colors": [],
+  "score": 1,
+  "not_ported": false
+ },
+ {
+  "unit": "blockGroupMob",
+  "boss": false,
+  "js_lines": 42,
+  "c_functions": [
+   "blockGroupMob_do",
+   "spawn_blockGroupMob"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "grower",
+  "boss": false,
+  "js_lines": 16,
+  "c_functions": [
+   "grower_do",
+   "spawn_grower"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "pitcher",
+  "boss": false,
+  "js_lines": 68,
+  "c_functions": [
+   "pitcher_spin",
+   "pitcher_look",
+   "pitcher_do",
+   "pitcher_onDeath",
+   "spawn_pitcher"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "pitcher4",
+  "boss": false,
+  "js_lines": 83,
+  "c_functions": [
+   "pitcher4_spin",
+   "pitcher4_look",
+   "pitcher4_onDeath",
+   "spawn_pitcher4",
+   "p4_ball"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": true
+ },
+ {
+  "unit": "beamer",
+  "boss": false,
+  "js_lines": 19,
+  "c_functions": [
+   "beamer_do",
+   "spawn_beamer"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "laserBaby",
+  "boss": false,
+  "js_lines": 57,
+  "c_functions": [
+   "laserBaby_do",
+   "spawn_laserBaby",
+   "laserMob_drawBeam",
+   "laserMob_drawBeamW"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "slasher",
+  "boss": false,
+  "js_lines": 99,
+  "c_functions": [
+   "slasher_laserSword",
+   "slasher_swordWaiting",
+   "slasher_swordGrow",
+   "slasher_swordSlash",
+   "slasher_do",
+   "spawn_slasher",
+   "slasher_is_growing",
+   "slasher_spear_probe",
+   "sword_drawBeam",
+   "slasherSpiderLeg_swordGrow",
+   "slasherSpiderLeg_laserSpear",
+   "slasherSpiderLeg_swordWaiting"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "shooter",
+  "boss": false,
+  "js_lines": 26,
+  "c_functions": [
+   "shooter_do",
+   "spawn_shooter"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ },
+ {
+  "unit": "spawner",
+  "boss": false,
+  "js_lines": 21,
+  "c_functions": [
+   "spawner_onDeath",
+   "spawner_do",
+   "spawn_spawner"
+  ],
+  "missing_calls": [],
+  "missing_numbers": [],
+  "extra_numbers": [],
+  "missing_colors": [],
+  "score": 0,
+  "not_ported": false
+ }
+]

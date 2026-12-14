@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><body><script>
+function lcg(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s;}}
+const RES=[];
+const sizes=[2,3,5,8,15,16,17,20,31,32,33,63,64,65,100,127,128,200,333,544,1000];
+for(const mode of [0,1,2,3]) for(const n of sizes){
+  const r=lcg(n*7+mode*1000+1); const key=[];
+  for(let i=0;i<n;i++){const v=r(); key.push(mode==0? v%1000 : mode==1? v%3 : mode==2? (i<n/2? i : n-i) : ((v%7)<5? i : v%50));}
+  const arr=[...Array(n).keys()]; const log=[];
+  arr.sort((a,b)=>{log.push(a*65536+b); return mode==1 ? ((key[a]===key[b])?0:(key[a]<key[b]?-1:1)) : key[a]-key[b];});
+  RES.push([mode,n,arr,log]);
+}
+window.RES=RES;
+</script></body></html>

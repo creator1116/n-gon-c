@@ -1,0 +1,12 @@
+# player.c functions the suite never executes (turn 124 sweep).
+wormhole_suck_powerUps
+m_calc_leg
+m_wakeCheck
+field_grapplingHook
+m_reset_history
+m_plasmaBall_setPositionToNose
+m_draw_update
+m_death_check
+m_coupling_change
+m_set_movement
+m_plasmaBall_scale

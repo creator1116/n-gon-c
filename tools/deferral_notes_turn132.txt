@@ -1,0 +1,52 @@
+# Every deferral-shaped note in src/ (excluding tests), turn 132.
+# Grep: ports with|ports when|port later|TODO|stub|placeholder|not yet|
+#       to be ported|handled elsewhere|lives in X.c        -> 38 hits
+#
+# FIXED TURN 134
+#   powerup.c Casimir.random + 7 calls; Casimir effect (was invented);
+#             ammo effect (was invented); over-heal, heal overflow, heal brake;
+#             Grand Unified Theory; spawn now uses duplicationChance()
+# FIXED TURN 137 — the GUN and FIELD drafts (all three drafts now 1:1)
+# FIXED TURN 136 — the TECH DRAFT (1:1, seeded), research.use re-roll,
+#   pseudoscience; Math.hash / Math.seededRandom (checked against Node)
+# STILL A STAND-IN — powerups_draft_autoPick() replaces the player's click
+# FIXED TURN 135 — boss power-up spawn: the four techs (isAddRemoveMaxHealth,
+#   isResearchReality, isBanish, isCouplingNoHit) + the final-level guard
+# DEFERRED TURN 134, with reasons
+#   powerup.c Lie group's mergedList — tech.h declares it a single double
+#   powerup.c dupExplode — isPowerUpsVanish's per-frame power-up expiry
+# FIXED TURN 133
+#   bullet.c  salvo, AIM-9 Sidewinder, necrophage, pressure vessel
+#   bullet.c  + railgun 2x-ammo condition, cavitation knockBack field,
+#               isAmmoFoamSize radius, foam muzzle scale, missile volley timing
+# FIXED TURN 132
+#   bullet.c  drones_gun_fire  isDroneRadioactive  gun ignored the tech entirely
+#   bullet.c  worm_do          isSporeFollow       + a third lockedOn state (-2)
+# STALE COMMENT, CODE ALREADY RIGHT (comment corrected)
+#   spawn.c   final boss motionLaser gate — already #define ... 1
+#   spawn.c   boss track "level.js not yet ported"
+# REAL GAP — the tech is ported and sets its flag; the branch is missing
+#   bullet.c  missile_onEnd      isMissileFast (liquid-propellant) 2nd explosion
+#   bullet.c  wave_doLongitudinal isPhononWave (sympathetic resonance)
+# NEEDS A MISSING PRIMITIVE
+#   bullet.c  drone_radio_do  isExponential — polygon-vs-map collision COUNT
+#   bullet.c  harpoon_gun_fire extraHarpoons (smelting) — rAF queue
+#   mob.c     two-piece split — Bodies.fromVertices
+#   mob.c     removeConsBB — per-mob body constraints
+#   bullet.c  pickUpTarget hand-off — block-holding path
+# OTHER
+#   level.c   spawn.blockDoor TODO (one map)
+#   powerup.c mergedList (no JS owner found) ; powerStorage with levels
+#   player.c:806, :1056 — branches waiting on bullet paths
+# DESCRIPTIVE, NOT DEFERRALS
+#   bullet.c:1231 "stub for unported guns" header, :1672, :1876 "stub-shaped"
+#   engine.c:54 "lives in physics.c" ; mob.c:44 "stub-compatible" ;
+#   player.c:2288 m.hold IS an empty stub in the JS ; spawn.c:2529 history ;
+#   tech.c:2187 Majorana rationale ; bullet.c:3345/4376 history notes
+
+--- turn 140 update ---
+FIXED  tech.isMissileFast (liquid-propellant): thrust + second-blast ephemera, test [264]
+FIXED  tech.isPhononWave (sympathetic resonance): both wave-gun variants, test [264]
+FIXED  (not a deferral note) time dilation: simulation.isTimeDilated was a stub read in
+       ten places; now m.isTimeDilated everywhere, field deleted, physics gate split
+REMAINING bullet branches: smelting (extraHarpoons), exponential growth (map-contact count)

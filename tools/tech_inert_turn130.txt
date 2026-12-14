@@ -1,0 +1,78 @@
+# The 64 C tech effects that change nothing observable from a fresh reset,
+# sorted (turn 130). Test [252] ratchets the total at 64.
+
+## STATE-DEPENDENT (C has code; acts once gun/mob/tech is held) — 14
+  scale invariance
+  sintering
+  ad hoc
+  Pareto efficiency
+  ersatz
+  Majorana fermion
+  Occams razor
+  exchange symmetry
+  placebo
+  reinforcement learning
+  harvest
+  score
+  reincarnation
+  stun
+
+## DEFERRED (setInterval/rAF; no timer queue here) — 4
+  applied science
+  panpsychism
+  panopticon
+  energy investment
+
+## BROWSER/RENDER ONLY (no gameplay to port) — 24
+  counterfactual
+  palantír
+  motion sickness
+  mouth
+  all-stars
+  true colors
+  not a bug
+  spinor
+  encryption
+  aerodynamics
+  pop-ups
+  music
+  performance
+  pitch
+  grayscale
+  blur
+  hue-rotate
+  brightness
+  umbra
+  lighter
+  n-gone
+  prism
+  cosmogonic myth
+  planetesimals
+
+## NEEDS A MISSING PRIMITIVE — 8
+  archetype  (sort-by-frequency pool)
+  aberration  (sort-by-frequency pool)
+  quintessence  (research.expend + rAF)
+  Lie group  (tech.mergedList)
+  UAV swarm  (research.expend / convertBotsTo)
+  bounce  (player restitution is hard-coded 0 in physics)
+  what the block?  (m.throwBlock is not a swappable hook)
+  wall jump  (jump sensor size is not a field)
+
+## FAITHFULLY INERT AT RESET — 2
+  zeitgeist
+  defragment
+
+## NOT YET CLASSIFIED — 12 (filed browser-only by turn 129's regex; JS not yet read)
+  prototypes
+  indistinguishable particles
+  shotgun shell
+  Sleipnir
+  diegesis
+  🐱
+  pareidolia
+  rule 30
+  rule 90
+  tinker
+  NFT
+  undefined

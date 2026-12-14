@@ -1,0 +1,503 @@
+{
+ "levels": {
+  "HVAC": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "template": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "testing": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "null": {
+   "ctxSites": 29,
+   "staticSites": 16,
+   "skipped": []
+  },
+  "initial": {
+   "ctxSites": 32,
+   "staticSites": 24,
+   "skipped": []
+  },
+  "final": {
+   "ctxSites": 4,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "gauntlet": {
+   "ctxSites": 8,
+   "staticSites": 12,
+   "skipped": []
+  },
+  "subway": {
+   "ctxSites": 2,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "reservoir": {
+   "ctxSites": 48,
+   "staticSites": 38,
+   "skipped": []
+  },
+  "reactor": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "towers": {
+   "ctxSites": 32,
+   "staticSites": 21,
+   "skipped": []
+  },
+  "factory": {
+   "ctxSites": 36,
+   "staticSites": 10,
+   "skipped": []
+  },
+  "labs": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "pavilion": {
+   "ctxSites": 30,
+   "staticSites": 34,
+   "skipped": []
+  },
+  "testChamber": {
+   "ctxSites": 2,
+   "staticSites": 4,
+   "skipped": []
+  },
+  "interferometer": {
+   "ctxSites": 60,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "gravitron": {
+   "ctxSites": 27,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "substructure": {
+   "ctxSites": 11,
+   "staticSites": 13,
+   "skipped": []
+  },
+  "corridor": {
+   "ctxSites": 40,
+   "staticSites": 38,
+   "skipped": []
+  },
+  "furnace": {
+   "ctxSites": 29,
+   "staticSites": 14,
+   "skipped": []
+  },
+  "lock": {
+   "ctxSites": 14,
+   "staticSites": 12,
+   "skipped": []
+  },
+  "sewers": {
+   "ctxSites": 24,
+   "staticSites": 16,
+   "skipped": []
+  },
+  "flocculation": {
+   "ctxSites": 28,
+   "staticSites": 20,
+   "skipped": []
+  },
+  "satellite": {
+   "ctxSites": 28,
+   "staticSites": 32,
+   "skipped": []
+  },
+  "rooftops": {
+   "ctxSites": 30,
+   "staticSites": 26,
+   "skipped": []
+  },
+  "aerie": {
+   "ctxSites": 50,
+   "staticSites": 38,
+   "skipped": []
+  },
+  "skyscrapers": {
+   "ctxSites": 28,
+   "staticSites": 32,
+   "skipped": []
+  },
+  "superstructure": {
+   "ctxSites": 33,
+   "staticSites": 26,
+   "skipped": []
+  },
+  "highrise": {
+   "ctxSites": 34,
+   "staticSites": 24,
+   "skipped": []
+  },
+  "warehouse": {
+   "ctxSites": 90,
+   "staticSites": 37,
+   "skipped": [
+    "custom: assigned in a nested / conditional context",
+    "custom: assigned in a nested / conditional context",
+    "custom: assigned in a nested / conditional context",
+    "custom: assigned in a nested / conditional context"
+   ]
+  },
+  "office": {
+   "ctxSites": 22,
+   "staticSites": 22,
+   "skipped": []
+  },
+  "stronghold": {
+   "ctxSites": 16,
+   "staticSites": 18,
+   "skipped": []
+  },
+  "basement": {
+   "ctxSites": 2,
+   "staticSites": 4,
+   "skipped": []
+  },
+  "house": {
+   "ctxSites": 86,
+   "staticSites": 82,
+   "skipped": []
+  },
+  "perplex": {
+   "ctxSites": 12,
+   "staticSites": 14,
+   "skipped": []
+  },
+  "coliseum": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "crossfire": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "vats": {
+   "ctxSites": 65,
+   "staticSites": 37,
+   "skipped": []
+  },
+  "ngon": {
+   "ctxSites": 38,
+   "staticSites": 27,
+   "skipped": []
+  },
+  "tunnel": {
+   "ctxSites": 81,
+   "staticSites": 14,
+   "skipped": []
+  },
+  "run": {
+   "ctxSites": 16,
+   "staticSites": 3,
+   "skipped": []
+  },
+  "islands": {
+   "ctxSites": 2,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "temple": {
+   "ctxSites": 0,
+   "staticSites": 0,
+   "skipped": []
+  },
+  "dripp": {
+   "ctxSites": 13,
+   "staticSites": 15,
+   "skipped": []
+  },
+  "biohazard": {
+   "ctxSites": 10,
+   "staticSites": 10,
+   "skipped": []
+  },
+  "stereoMadness": {
+   "ctxSites": 641,
+   "staticSites": 353,
+   "skipped": []
+  },
+  "yingYang": {
+   "ctxSites": 10,
+   "staticSites": 4,
+   "skipped": []
+  },
+  "staircase": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "fortress": {
+   "ctxSites": 18,
+   "staticSites": 20,
+   "skipped": []
+  },
+  "commandeer": {
+   "ctxSites": 118,
+   "staticSites": 116,
+   "skipped": []
+  },
+  "clock": {
+   "ctxSites": 262,
+   "staticSites": 149,
+   "skipped": []
+  },
+  "buttonbutton": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "movers": {
+   "ctxSites": 21,
+   "staticSites": 23,
+   "skipped": []
+  },
+  "downpour": {
+   "ctxSites": 227,
+   "staticSites": 137,
+   "skipped": []
+  },
+  "dungeon": {
+   "ctxSites": 109,
+   "staticSites": 9,
+   "skipped": []
+  },
+  "superNgonBros": {
+   "ctxSites": 13,
+   "staticSites": 11,
+   "skipped": []
+  },
+  "underpass": {
+   "ctxSites": 154,
+   "staticSites": 10,
+   "skipped": []
+  },
+  "map": {
+   "ctxSites": 25,
+   "staticSites": 25,
+   "skipped": []
+  },
+  "cantilever": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "tlinat": {
+   "ctxSites": 0,
+   "staticSites": 0,
+   "skipped": [
+    "custom: assigned in a nested / conditional context",
+    "customTopLayer: assigned in a nested / conditional context"
+   ]
+  },
+  "ruins": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "ace": {
+   "ctxSites": 18,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "crimsonTowers": {
+   "ctxSites": 20,
+   "staticSites": 16,
+   "skipped": []
+  },
+  "LaunchSite": {
+   "ctxSites": 176,
+   "staticSites": 154,
+   "skipped": []
+  },
+  "shipwreck": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "unchartedCave": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "dojo": {
+   "ctxSites": 5,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "arena": {
+   "ctxSites": 46,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "soft": {
+   "ctxSites": 20,
+   "staticSites": 17,
+   "skipped": []
+  },
+  "flappyGon": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "rings": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "trial": {
+   "ctxSites": 0,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "zenith": {
+   "ctxSites": 80,
+   "staticSites": 73,
+   "skipped": []
+  },
+  "archipelago": {
+   "ctxSites": 63,
+   "staticSites": 61,
+   "skipped": []
+  },
+  "vents": {
+   "ctxSites": 12,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "turbine": {
+   "ctxSites": 189,
+   "staticSites": 143,
+   "skipped": []
+  },
+  "intervals": {
+   "ctxSites": 6,
+   "staticSites": 2,
+   "skipped": []
+  },
+  "walk": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "crouch": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "jump": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "hold": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "throw": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "throwAt": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "fire": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "deflect": {
+   "ctxSites": 7,
+   "staticSites": 9,
+   "skipped": []
+  },
+  "heal": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  },
+  "nailGun": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "shotGun": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "superBall": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "matterWave": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "missile": {
+   "ctxSites": 7,
+   "staticSites": 9,
+   "skipped": []
+  },
+  "stack": {
+   "ctxSites": 6,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "mine": {
+   "ctxSites": 8,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "grenades": {
+   "ctxSites": 15,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "harpoon": {
+   "ctxSites": 9,
+   "staticSites": 8,
+   "skipped": []
+  },
+  "diamagnetism": {
+   "ctxSites": 3,
+   "staticSites": 4,
+   "skipped": []
+  },
+  "trainingTemplate": {
+   "ctxSites": 4,
+   "staticSites": 6,
+   "skipped": []
+  }
+ },
+ "totals": {
+  "ctxSites": 3480,
+  "staticSites": 2282,
+  "drawOps": 813,
+  "blocks": 170
+ }
+}

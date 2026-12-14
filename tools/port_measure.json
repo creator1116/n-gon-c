@@ -1,0 +1,133 @@
+{
+ "spawn": {
+  "units": 205,
+  "gameplay_lines": 10571,
+  "gameplay_ported": 10470,
+  "gameplay_strict": 10231,
+  "js_emits": 252,
+  "c_emits_credited": 70,
+  "gameplay_pct": 99.04455586037271,
+  "strict_pct": 96.78365339135371,
+  "drawing_pct": 27.77777777777778
+ },
+ "level": {
+  "units": 144,
+  "gameplay_lines": 28373,
+  "gameplay_ported": 28257,
+  "gameplay_strict": 21507,
+  "js_emits": 1709,
+  "c_emits_credited": 845,
+  "gameplay_pct": 99.5911606104395,
+  "strict_pct": 75.800937511014,
+  "drawing_pct": 49.44411936805149
+ },
+ "player": {
+  "units": 83,
+  "gameplay_lines": 4054,
+  "gameplay_ported": 3741,
+  "gameplay_strict": 3594,
+  "js_emits": 228,
+  "c_emits_credited": 54,
+  "gameplay_pct": 92.27923038973853,
+  "strict_pct": 88.65318204242723,
+  "drawing_pct": 23.68421052631579
+ },
+ "bullet": {
+  "units": 87,
+  "gameplay_lines": 5909,
+  "gameplay_ported": 5896,
+  "gameplay_strict": 5674,
+  "js_emits": 78,
+  "c_emits_credited": 40,
+  "gameplay_pct": 99.77999661533255,
+  "strict_pct": 96.02301573870368,
+  "drawing_pct": 51.282051282051285
+ },
+ "mob": {
+  "units": 8,
+  "gameplay_lines": 970,
+  "gameplay_ported": 965,
+  "gameplay_strict": 130,
+  "js_emits": 33,
+  "c_emits_credited": 11,
+  "gameplay_pct": 99.48453608247422,
+  "strict_pct": 13.402061855670103,
+  "drawing_pct": 33.333333333333336
+ },
+ "powerup": {
+  "units": 54,
+  "gameplay_lines": 1397,
+  "gameplay_ported": 1114,
+  "gameplay_strict": 1028,
+  "js_emits": 11,
+  "c_emits_credited": 0,
+  "gameplay_pct": 79.74230493915533,
+  "strict_pct": 73.58625626342162,
+  "drawing_pct": 0.0
+ },
+ "simulation": {
+  "units": 54,
+  "gameplay_lines": 1311,
+  "gameplay_ported": 894,
+  "gameplay_strict": 453,
+  "js_emits": 22,
+  "c_emits_credited": 5,
+  "gameplay_pct": 68.19221967963387,
+  "strict_pct": 34.55377574370709,
+  "drawing_pct": 22.727272727272727
+ },
+ "tech": {
+  "units": 556,
+  "gameplay_lines": 10299,
+  "gameplay_ported": 8651.5,
+  "gameplay_strict": 8651.5,
+  "js_emits": 13,
+  "c_emits_credited": 0,
+  "gameplay_pct": 84.00330129138752,
+  "strict_pct": 84.00330129138752,
+  "drawing_pct": 0.0
+ },
+ "lore": {
+  "units": 10,
+  "gameplay_lines": 859,
+  "gameplay_ported": 786,
+  "gameplay_strict": 786,
+  "js_emits": 0,
+  "c_emits_credited": 0,
+  "gameplay_pct": 91.50174621653085,
+  "strict_pct": 91.50174621653085,
+  "drawing_pct": null
+ },
+ "index": {
+  "units": 49,
+  "gameplay_lines": 757,
+  "gameplay_ported": 44,
+  "gameplay_strict": 44,
+  "js_emits": 0,
+  "c_emits_credited": 0,
+  "gameplay_pct": 5.812417437252312,
+  "strict_pct": 5.812417437252312,
+  "drawing_pct": null
+ },
+ "engine": {
+  "units": 3,
+  "gameplay_lines": 201,
+  "gameplay_ported": 146,
+  "gameplay_strict": 146,
+  "js_emits": 0,
+  "c_emits_credited": 0,
+  "gameplay_pct": 72.636815920398,
+  "strict_pct": 72.636815920398,
+  "drawing_pct": null
+ },
+ "PROJECT": {
+  "gameplay_lines": 64701,
+  "gameplay_ported": 60964.5,
+  "gameplay_strict": 52244.5,
+  "js_emits": 2346,
+  "c_emits_credited": 1025,
+  "gameplay_pct": 94.22497333889739,
+  "strict_pct": 80.74759277290923,
+  "drawing_pct": 43.691389599317986
+ }
+}

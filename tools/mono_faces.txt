@@ -1,0 +1,26 @@
+# size style: the generic monospace's faces (NGON_FONTLOG=1 prints MONOLOG for an unbaked one): #text-log 15.6 (its <strong>, <em>), the updates <pre> 13.65,
+# the instructions <pre> 16, the pause menu's console log (1600 / 1800 / 2000 px windows), the log's smaller / italic spans
+15.6 0
+15.6 1
+15.6 2
+15.6 3
+13.65 0
+13.65 1
+16 0
+16 1
+16 2
+12.8 0
+12.8 1
+12.8 2
+8.3317 0
+8.3317 1
+8.3317 2
+8.3317 3
+9.7682 0
+9.7682 1
+9.7682 2
+9.7682 3
+10.7737 0
+10.7737 1
+10.7737 2
+10.7737 3

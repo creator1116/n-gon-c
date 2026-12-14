@@ -1,0 +1,22 @@
+BS01 station-2 doors in phase	src/level.c	    levelField[subwayDoor[1]].b1 = (simulation.cycle % 240) > 120;	    levelField[subwayDoor[1]].b1 = (simulation.cycle % 240) < 120;
+BS02 dong damage x10	src/level.c	m_take_damage(0.05 * spawn_dmgToPlayerByLevelsCleared());	m_take_damage(0.5 * spawn_dmgToPlayerByLevelsCleared());
+BS03 restoreBoss teleport every 18	src/level.c	    if (self->seePlayerRecall && !(simulation.cycle % 17)) {	    if (self->seePlayerRecall && !(simulation.cycle % 18)) {
+BS04 wave does no damage	src/level.c	                m_take_damage(damage);	                (void)damage;
+BS05 Poly back to 32 vertices	src/physics.h	#define MAX_POLY_VERTS 40	#define MAX_POLY_VERTS 32
+BS06 dojo vanish never queried	src/level.c	    for (int i = 0; i < dojoVanishN; i++) dojo_vanish_query(&dojoVanishes[i]);	    (void)dojoVanishN;
+BS07 toFixed ties round down	src/tech_desc_rt.c	bool up = rest[0] >= '5';	bool up = rest[0] > '5';
+BS08 aerostat ignores its count	src/tech_desc_gen.c	if (techList[49].count)	if (0)
+BS09 ephemera pool 48 again	src/simulation.h	#define MAX_EPHEMERA 512	#define MAX_EPHEMERA 48
+BS10 no pause debounce	src/tech.c	pauseKeyReadyAt = nowMs + 300;	pauseKeyReadyAt = nowMs;
+BS11 slider not snapped to its text	src/tech.c	    char t[32]; snprintf(t, sizeof t, "%.1f", x); return strtod(t, NULL);	    return x;
+BS12 easy bonus for the string "1"	src/powerup.c	    else if (simulation.difficultyMode == 1 && !simulation.difficultyModeIsString)	    else if (simulation.difficultyMode == 1)
+BS13 no string concatenation	src/powerup.c	    if (!simulation.difficultyModeIsString) return x + simulation.difficultyMode;	    return x + simulation.difficultyMode;
+BS14 isHideHUD does not halve mobs	src/spawn.c	    const double mobs = 5 * log(level.levelsCleared + 1) * (localSettings.isHideHUD ? 0.5 : 1);	    const double mobs = 5 * log(level.levelsCleared + 1);
+BS15 lore tech never counts	src/tech.c	    (void)a; lore.techCount++;	    (void)a;
+BS16 only 5 lore chapters	src/lore.h	#define LORE_CHAPTERS 7	#define LORE_CHAPTERS 5
+BS17 choice does not step back	src/lore.c	static void lore_answer(LoreSentence follow) { lore.sentence--;	static void lore_answer(LoreSentence follow) {
+BS18 waves ignore live mobs	src/lore.c	const int n = mob_arrayLength(); if (n == 0	const int n = 1; if (n == 0
+BS19 lore speaks on any level	src/lore.c	    if (level.onLevel < level.levelCount && level.levels[level.onLevel]) return;	    (void)0;
+BS20 storeTech forgets the flip	src/player.c	    localSettings.entanglement.isHorizontalFlipped = simulation.isHorizontalFlipped;	    localSettings.entanglement.isHorizontalFlipped = false;
+BS21 null level does not pop itself	src/level.c	    if (level.levelCount > 0) level.levelCount--;     /* level.levels.pop()	    if (0) level.levelCount--;     /* level.levels.pop()
+BS22 finalBoss quantum-Zeno guard gone	src/spawn.c	    if (m.health < 0) {                                   /* "needed for quantum Zeno effect" */	    if (0) {                                   /* "needed for quantum Zeno effect" */

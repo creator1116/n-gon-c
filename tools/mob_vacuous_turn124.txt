@@ -1,0 +1,16 @@
+# mob.c functions the suite never executes (turn 124 sweep).
+mob_apply_springs
+mob_searchSpring
+mob_repelBullets
+mob_chain_follow
+mob_harmZone
+mob_seePlayerByDistOrLOS
+mob_explode
+status_remove_type
+mob_cloak
+mob_pullPlayer
+mob_alert_nearby
+mob_timeLimit
+mob_seePlayerCheckByDistance
+mob_grow
+mob_alwaysSeePlayer
